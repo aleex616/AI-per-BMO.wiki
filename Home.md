@@ -15,5 +15,5 @@ Successivamente useremo qualcosa che non so ancora cosa, per trasformare le paro
 
 ###  Journal:
 
-- **17/03:** Entrambi i componenti hanno lavorato alla creazione di un applicazione base
-- **24/03:** Entrambi i componenti hanno lavorato sulla creazione di un modello per la faccia di BMO e sull'integrazione di essa sull'applicazionne
+- **17/03/2026:** Entrambi i componenti hanno lavorato alla creazione di un applicazione base
+- **24/03/2026:** Entrambi i componenti hanno lavorato sulla creazione di un modello per la faccia di BMO e sull'integrazione di essa sull'applicazionne
