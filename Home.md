@@ -1,4 +1,4 @@
-Welcome to the AI-for-BMO wiki!
+#  Welcome to the AI-for-BMO wiki!
 
 In questo progetto realizzeremo la parte software per un robot chiamato **BMO** realizzato da [SimoneBrancaglion.](https://github.com/LeonixGamesIndustries)
 
@@ -13,4 +13,7 @@ L'idea è quella di realizzare un **applicazione per Android** capace di eseguir
 
 Successivamente useremo qualcosa che non so ancora cosa, per trasformare le parole pronunciate dall'utente in testo e trasformare poi, il testo generato dall' AI in audio.
 
+###  Journal:
 
+- **17/07:** Entrambi i componenti hanno lavorato alla creazione di un applicazione base
+- **24/07:** Entrambi i componenti hanno lavorato sulla creazione di un modello per la faccia di BMO e sull'integrazione di essa sull'applicazionne
