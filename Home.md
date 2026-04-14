@@ -16,4 +16,7 @@ Successivamente useremo qualcosa che non so ancora cosa, per trasformare le paro
 ###  Journal:
 
 - **17/03/2026:** Entrambi i componenti hanno lavorato alla creazione di un applicazione base
-- **24/03/2026:** Entrambi i componenti hanno lavorato sulla creazione di un modello per la faccia di BMO e sull'integrazione di essa sull'applicazionne
+- **24/03/2026:** Entrambi i componenti hanno lavorato sulla creazione di un modello per la faccia di BMO e sull'integrazione di essa sull'applicazione
+- **31/03/2026:** uno dei due componenti era assente l'altro ha cercato di implementare la AI integrando nell'applicazione
+- **07/04/2026:** Nonostante non ci fosse stata lezione a scuola entrambi i componenti si sono messi a lavorare e sono riusciti a implementare loSpeech-to-Text e il Text-to-Speech
+- **14/04/3036:** Abbiamo iniziato a provare la nostra AI per vedere se funzionava tutto correttamente e vedere i problemi da risolvere
