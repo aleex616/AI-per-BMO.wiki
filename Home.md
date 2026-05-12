@@ -24,4 +24,7 @@ Successivamente useremo qualcosa che non so ancora cosa, per trasformare le paro
 - **24/03/2026:** Entrambi i componenti hanno lavorato sulla creazione di un modello per la faccia di BMO e sull'integrazione di essa sull'applicazione
 - **31/03/2026:** uno dei due componenti era assente l'altro ha cercato di implementare la AI integrando nell'applicazione
 - **07/04/2026:** Nonostante non ci fosse stata lezione a scuola entrambi i componenti si sono messi a lavorare e sono riusciti a implementare lo Speech-to-Text e il Text-to-Speech
-- **14/04/3036:** Abbiamo iniziato a provare la nostra AI per vedere se funzionava tutto correttamente e vedere i problemi da risolvere, abbiamo iniziato a pensare al piano B dato che i compagni che si stanno occupando della parte fisica
+- **14/04/2036:** Abbiamo iniziato a provare la nostra AI per vedere se funzionava tutto correttamente e vedere i problemi da risolvere, abbiamo iniziato a pensare al piano B dato che i compagni che si stanno occupando della parte fisica
+- **21/04/2026:** Abbiamo iniziato a programmare le varie funzioni dell'AI
+- **28/04/2026:** Abbiamo testato l'app con la nostra IA e abbiamo analizzato e risolto i problemi riscontrati 
+- **05/05/2026:** Abbiamo iniziato a stampare i vari pezzi in 3D del nostro robottino
