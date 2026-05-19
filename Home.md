@@ -28,3 +28,5 @@ Successivamente useremo qualcosa che non so ancora cosa, per trasformare le paro
 - **21/04/2026:** Abbiamo iniziato a programmare le varie funzioni dell'AI
 - **28/04/2026:** Abbiamo testato l'app con la nostra IA e abbiamo analizzato e risolto i problemi riscontrati 
 - **05/05/2026:** Abbiamo iniziato a stampare i vari pezzi in 3D del nostro robottino
+- **12/05/2026:** Abbiamo finito di stampare i pezzi 3D e abbiamo montato il robottino
+- **19/05/2026:** Robottino completato e presentazione del progetto
